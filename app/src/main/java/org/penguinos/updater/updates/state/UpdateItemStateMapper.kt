@@ -173,6 +173,7 @@ class UpdateItemStateMapper(
                 R.string.list_build_version,
                 update.version,
             ),
+            version = update.version,
             status = state.titleRes?.let { context.getString(it) } ?: "",
             fileSize = Formatter.formatShortFileSize(context, update.fileSize),
             isIncremental = update.isIncremental,

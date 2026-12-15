@@ -14,6 +14,7 @@ data class UpdateItemState(
 
     val buildDate: String,
     val buildVersion: String,
+    val version: String = "",
     val status: String,
 
     val fileSize: String,

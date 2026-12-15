@@ -197,4 +197,17 @@
     <string name="local_update_import_success_message">Build date: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nTap the imported update to view available actions.</string>
     <string name="local_update_import_failure">Failed to import local update</string>
     <string name="local_update_name">Local update</string>
+
+    <!-- Software update page -->
+    <string name="software_update_title">Software update</string>
+    <string name="software_version">Software version</string>
+    <string name="software_size_incremental"><xliff:g id="size" example="312 MB">%1$s</xliff:g> (incremental)</string>
+    <string name="software_up_to_date">Your system is up to date</string>
+    <string name="about_this_update">About this update</string>
+    <string name="about_this_version">About this version</string>
+    <string name="other_builds">Other builds</string>
+    <string name="action_download_install">Download &amp; install</string>
+    <string name="pill_downloading">Downloading\u2026 <xliff:g id="percent" example="30%">%1$s</xliff:g></string>
+    <string name="pill_installing">Installing\u2026 <xliff:g id="percent" example="45%">%1$s</xliff:g></string>
+    <string name="pill_resume">Resume \u00b7 <xliff:g id="percent" example="30%">%1$s</xliff:g></string>
 </resources>
